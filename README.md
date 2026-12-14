@@ -37,7 +37,7 @@ The repository is organized into two main components:
 
 | Path | Description |
 | --- | --- |
-| [`torch-ists/`](torch-ists/) | Standalone library for **irregular time series** classification. Provides a unified interface (`ists_classifier`) over a large family of baselines and the TANDEM model, motivated by prior works such as Stable Neural SDEs [1] and DualDynamics [2]. |
+| [`torch-ists/`](torch-ists/) | Bundled paper implementation for **irregular time series** classification. Provides a unified interface (`ists_classifier`) over a large family of baselines and the TANDEM model, motivated by prior works such as Stable Neural SDEs [1] and DualDynamics [2]. |
 | [`physionet-sepsis/`](physionet-sepsis/) | Experiments on the **PhysioNet Sepsis** dataset, evaluating TANDEM in a clinical classification task under missingness. The base pipeline follows the Neural CDE setup of [3]. |
 
 ```
@@ -61,6 +61,8 @@ TANDEM/
 ```
 
 ---
+
+To reproduce the paper’s archive classification benchmarks, use the experimental code bundled in [`torch-ists/`](torch-ists/). For deployment and new applications, see [nde-for-ts/torch-ists](https://github.com/nde-for-ts/torch-ists), a separately maintained standalone package with a different layout and contents.
 
 ## Installation
 
